@@ -74,7 +74,6 @@ This project was developed as a hands-on learning experience focused on:
 The following features are planned for future versions:
 
 - [ ] **IPv6 Support:** extend target validation and scanning capabilities to IPv6 addresses and networks.
-- [ ] **TCP Timestamp Analysis:** explore TCP timestamp options in SYN scan responses as an additional packet analysis mechanism.
 - [ ] **Additional Host Discovery Methods:** expand host discovery capabilities with techniques such as ARP scanning.
 - [ ] **Better Service Detection:** identify services and protocols running on open ports.
 - [ ] **Enhanced Port Classification:** provide more detailed analysis and classification of open, closed, and filtered ports.
