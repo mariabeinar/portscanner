@@ -88,4 +88,3 @@ The following features are planned for future versions:
 ## Disclaimer
 
 This project was developed for educational purposes and cybersecurity learning. It should only be used on networks and systems owned by the user or where explicit authorization for testing has been granted.
-# portscanner
